@@ -32,6 +32,11 @@
 		F09D6989301353B8003586E5 /* mount_cd9660 in Resources */ = {isa = PBXBuildFile; fileRef = F09D698130134A65003586E5 /* mount_cd9660 */; };
 		F09D698D30135D7A003586E5 /* cd9660_module.c in Sources */ = {isa = PBXBuildFile; fileRef = F09D698C30135D7A003586E5 /* cd9660_module.c */; };
 		F09D698E3013614D003586E5 /* cd9660_rrip.c in Sources */ = {isa = PBXBuildFile; fileRef = F09D696A3013434D003586E5 /* cd9660_rrip.c */; };
+		F09D6999301477CE003586E5 /* libutil.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = F09D6998301477AA003586E5 /* libutil.tbd */; };
+		F09D699B301477D7003586E5 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F09D699A301477D7003586E5 /* CoreFoundation.framework */; };
+		F09D699D301477DF003586E5 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F09D699C301477DF003586E5 /* IOKit.framework */; };
+		F09D69AA30147C52003586E5 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = F09D69A930147C52003586E5 /* main.m */; };
+		F09D69AD30147E8E003586E5 /* cd9660.util in Resources */ = {isa = PBXBuildFile; fileRef = F09D69A230147A57003586E5 /* cd9660.util */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -56,10 +61,26 @@
 			remoteGlobalIDString = F09D694C30133A8A003586E5;
 			remoteInfo = cd9660_kext;
 		};
+		F09D69AB30147E88003586E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F09D694230133A64003586E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F09D69A130147A57003586E5;
+			remoteInfo = cd9660.util;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		F09D697F30134A65003586E5 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		F09D69A030147A57003586E5 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = /usr/share/man/man1/;
@@ -94,6 +115,11 @@
 		F09D698330134A65003586E5 /* main.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
 		F09D698830134C42003586E5 /* CODERENOVATION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CODERENOVATION.md; sourceTree = "<group>"; };
 		F09D698C30135D7A003586E5 /* cd9660_module.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = cd9660_module.c; sourceTree = "<group>"; };
+		F09D6998301477AA003586E5 /* libutil.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libutil.tbd; path = usr/lib/libutil.tbd; sourceTree = SDKROOT; };
+		F09D699A301477D7003586E5 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		F09D699C301477DF003586E5 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		F09D69A230147A57003586E5 /* cd9660.util */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = cd9660.util; sourceTree = BUILT_PRODUCTS_DIR; };
+		F09D69A930147C52003586E5 /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -115,6 +141,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F09D699B301477D7003586E5 /* CoreFoundation.framework in Frameworks */,
+				F09D6999301477CE003586E5 /* libutil.tbd in Frameworks */,
+				F09D699D301477DF003586E5 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09D699F30147A57003586E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -130,7 +166,9 @@
 				F09D696030133B2D003586E5 /* cd9660_fs */,
 				F09D694F30133A8A003586E5 /* cd9660_kext */,
 				F09D698230134A65003586E5 /* mount_cd9660 */,
+				F09D69A330147A57003586E5 /* cd9660_util */,
 				F09D694E30133A8A003586E5 /* Products */,
+				F09D6997301477AA003586E5 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -140,6 +178,7 @@
 				F09D694D30133A8A003586E5 /* cd9660.kext */,
 				F09D695A30133AB7003586E5 /* cd9660.fs */,
 				F09D698130134A65003586E5 /* mount_cd9660 */,
+				F09D69A230147A57003586E5 /* cd9660.util */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -206,6 +245,24 @@
 			path = mount_cd9660;
 			sourceTree = "<group>";
 		};
+		F09D6997301477AA003586E5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F09D699C301477DF003586E5 /* IOKit.framework */,
+				F09D699A301477D7003586E5 /* CoreFoundation.framework */,
+				F09D6998301477AA003586E5 /* libutil.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F09D69A330147A57003586E5 /* cd9660_util */ = {
+			isa = PBXGroup;
+			children = (
+				F09D69A930147C52003586E5 /* main.m */,
+			);
+			path = cd9660_util;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
@@ -248,6 +305,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				F09D69AC30147E88003586E5 /* PBXTargetDependency */,
 				F09D698B301353C2003586E5 /* PBXTargetDependency */,
 			);
 			name = cd9660_fs;
@@ -272,6 +330,23 @@
 			productReference = F09D698130134A65003586E5 /* mount_cd9660 */;
 			productType = "com.apple.product-type.tool";
 		};
+		F09D69A130147A57003586E5 /* cd9660.util */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F09D69A630147A57003586E5 /* Build configuration list for PBXNativeTarget "cd9660.util" */;
+			buildPhases = (
+				F09D699E30147A57003586E5 /* Sources */,
+				F09D699F30147A57003586E5 /* Frameworks */,
+				F09D69A030147A57003586E5 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = cd9660.util;
+			productName = cd9660_util;
+			productReference = F09D69A230147A57003586E5 /* cd9660.util */;
+			productType = "com.apple.product-type.tool";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -290,6 +365,9 @@
 						CreatedOnToolsVersion = 11.7;
 					};
 					F09D698F30138755003586E5 = {
+						CreatedOnToolsVersion = 11.7;
+					};
+					F09D69A130147A57003586E5 = {
 						CreatedOnToolsVersion = 11.7;
 					};
 				};
@@ -311,6 +389,7 @@
 				F09D695930133AB7003586E5 /* cd9660_fs */,
 				F09D698030134A65003586E5 /* mount_cd9660 */,
 				F09D698F30138755003586E5 /* cd9660 */,
+				F09D69A130147A57003586E5 /* cd9660.util */,
 			);
 		};
 /* End PBXProject section */
@@ -327,6 +406,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F09D69AD30147E8E003586E5 /* cd9660.util in Resources */,
 				F09D6989301353B8003586E5 /* mount_cd9660 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -364,6 +444,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F09D699E30147A57003586E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F09D69AA30147C52003586E5 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -381,6 +469,11 @@
 			isa = PBXTargetDependency;
 			target = F09D694C30133A8A003586E5 /* cd9660_kext */;
 			targetProxy = F09D699530138762003586E5 /* PBXContainerItemProxy */;
+		};
+		F09D69AC30147E88003586E5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F09D69A130147A57003586E5 /* cd9660.util */;
+			targetProxy = F09D69AB30147E88003586E5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -788,6 +881,119 @@
 			};
 			name = Release;
 		};
+		F09D69A730147A57003586E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F09D69A830147A57003586E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -832,6 +1038,15 @@
 			buildConfigurations = (
 				F09D699130138755003586E5 /* Debug */,
 				F09D699230138755003586E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F09D69A630147A57003586E5 /* Build configuration list for PBXNativeTarget "cd9660.util" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F09D69A730147A57003586E5 /* Debug */,
+				F09D69A830147A57003586E5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
